@@ -6,3 +6,10 @@
 - **Rejected alternatives**: Single universal APK; committing keystores directly; requiring manual local signing for GitHub Releases.
 - **Reason for rejection**: Universal APKs are significantly larger (~3x file size) containing unneeded native libraries for end users. Committing keystores to git is an intolerable security hazard. Hardcoding release signing without fallback breaks local builds when developers don't have the production release key.
 - **Reversal trigger**: If Google Play AAB bundle distribution is reintroduced as the sole distribution channel.
+
+## 2026-11-30: Upgrade Gradle Wrapper to 9.3.1 for Flutter CI
+
+- **Decision**: Upgraded `distributionUrl` in `android/gradle/wrapper/gradle-wrapper.properties` to `gradle-9.3.1-all.zip` and appended `--android-skip-build-dependency-validation` to `flutter build apk` in CI.
+- **Rejected alternatives**: Upgrading Gradle via Android Studio GUI; relying on local IDE prompts.
+- **Reason for rejection**: Modifying `gradle-wrapper.properties` directly in terminal is deterministic and atomic, eliminating unnecessary IDE overhead and sync churn.
+- **Reversal trigger**: Upstream Flutter changes its minimum Gradle baseline or AGP version compatibility.

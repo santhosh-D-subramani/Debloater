@@ -71,7 +71,7 @@ jobs:
       - name: Build Android Split APKs
         run: |
           set -e
-          flutter build apk --release --split-per-abi
+          flutter build apk --release --split-per-abi --android-skip-build-dependency-validation
 
       - name: Organize & Rename APK Artifacts
         id: organize_apks

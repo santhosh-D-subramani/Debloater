@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Included interactive architecture guide and SHA-256 checksum generation in release notes.
   - Configured Gradle signing config fallback in `android/app/build.gradle.kts` for secure release signing using `key.properties`.
   - Reinforced `.gitignore` patterns for keystores and secret property files.
+  - Upgraded Gradle distribution wrapper to `9.3.1` and enabled `--android-skip-build-dependency-validation` in release step.
 
 ## [8.17.34] - 2026-11-30
 ### Refactor & Clean
