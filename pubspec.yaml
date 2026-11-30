@@ -1,7 +1,7 @@
 name: systemappremover
 description: "Flutter App that deletes System Apps(Bloatware especially)."
 publish_to: 'none'
-version: 8.17.34+111
+version: 8.17.35+111
 environment:
   sdk: ^3.6.0
 # flutter pub upgrade --major-versions

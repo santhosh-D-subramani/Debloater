@@ -54,13 +54,17 @@ app.*.map.json
 
 # Signing, keys, and environment secrets
 *.jks
+**/*.jks
 *.keystore
+**/*.keystore
 *.p12
 *.pem
 .env
 .env.*
 android/key.properties
+**/android/key.properties
 key.properties
+**/key.properties
 translator_key
 
 # Tests

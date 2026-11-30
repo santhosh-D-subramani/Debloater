@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),  
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.17.35] - 2026-11-30
+### Chore & CI
+- **Automated Split APK Release Workflow:**
+  - Added GitHub Actions workflow (`.github/workflows/android-release.yml`) for building split release APKs (`arm64-v8a`, `armeabi-v7a`, `x86_64`) with automated GitHub Releases on tags.
+  - Included interactive architecture guide and SHA-256 checksum generation in release notes.
+  - Configured Gradle signing config fallback in `android/app/build.gradle.kts` for secure release signing using `key.properties`.
+  - Reinforced `.gitignore` patterns for keystores and secret property files.
+
 ## [8.17.34] - 2026-11-30
 ### Refactor & Clean
 - **Clean Open-Source Release:**
