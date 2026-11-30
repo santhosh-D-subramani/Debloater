@@ -1,0 +1,20 @@
+#synthetic-package: false
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+untranslated-messages-file: untranslated.txt
+translator:
+  key_file: translator_key
+  # key_file: "C:\\Users\\hfmmb\\AndroidStudioProjects\\systemappremover\\translator_key"
+  service: Google
+  targets:
+    - en
+    - de
+    - fr
+    - hi
+    - ta
+    - zh
+    - ja
+    - es
+    - pt
+    - ru

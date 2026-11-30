@@ -23,10 +23,5 @@
   "com.heytap.market": "CantUninstall",
   "com.transsion.fmradio": "CantUninstall",
   "tech.palm.id": "CantUninstall",
-  "com.transsion.aivoiceassistant": "CantUninstall",
-  "com.transsion.phonemaster": "Unsafe",
-  "com.transsion.phonemanager": "Unsafe",
-  "com.transsion.batterylab": "Unsafe",
-  "android.auto_generated_rro__": "Unsafe",
-  "android.auto_generated_vendor_": "Unsafe"
+  "com.transsion.aivoiceassistant": "CantUninstall"
 }

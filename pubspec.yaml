@@ -1,49 +1,90 @@
 name: systemappremover
 description: "Flutter App that deletes System Apps(Bloatware especially)."
 publish_to: 'none'
-version: 6.0.0+6
+version: 8.17.34+111
 environment:
-  sdk: ^3.5.3
-dependencies:
-  animate_do: ^3.3.4
-  #app_bar_with_search_switch: ^1.8.6
-  clipboard: ^0.1.3
-  cupertino_icons: ^1.0.8
-  device_apps: ^2.2.0
-  device_info_plus: ^11.0.0
-  dynamic_color: ^1.7.0
+  sdk: ^3.6.0
+# flutter pub upgrade --major-versions
+dependencies: # active - 27/28
   flutter:
     sdk: flutter
-  #flutter_scrolling_fab_animated: ^0.1.5
-  flutter_slidable: ^3.1.1
-  fluttertoast: ^8.2.8
-  get: ^4.6.6
-  country_flags: ^3.0.0
-  grouped_list: ^6.0.0
-  google_mobile_ads: ^5.2.0
-  hsv_color_pickers: ^0.3.0
-  logger: ^2.4.0
-  modal_bottom_sheet: ^3.0.0
-  #pubspec_dependency_sorter: ^1.0.5
-  shared_preferences: ^2.3.2
-  social_media_flutter: ^0.0.2
-  toastification: ^2.3.0
-  toggle_switch: ^2.3.0
-  collection: 1.18.0
-  youtube_player_iframe: ^5.2.0
-  app_version_update: ^5.0.3
-  package_info_plus: ^8.0.3
-  adblock_detector: ^0.0.2
-  firebase_core: ^3.6.0
-  firebase_crashlytics: ^4.1.3
-  skeletonizer: ^1.4.2
-  page_transition: ^2.1.0
+  flutter_localizations:
+    sdk: flutter
+
+  # Animation/UI 6
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_slidable: ^3.1.2
+  animate_do: ^3.3.4
+  dynamic_color: ^1.9.0
+  modal_progress_hud_nsn: ^0.5.1
+
+  # Firebase 4
+  firebase_core: ^3.15.2
+  firebase_crashlytics: ^4.3.10
+  firebase_app_check: ^0.3.2
+  cloud_firestore: ^5.6.12
+  firebase_remote_config: ^5.5.0
+  # State Management 2
+  flutter_riverpod: ^2.6.1
+  #riverpod_annotation: ^2.6.1
+
+  # Utilities 13
+  clipboard: ^0.1.3
+  shared_preferences: ^2.5.6
+  shared_preferences_riverpod: ^0.3.0
+  http: ^1.2.2
+
+  intl: any
+  collection: 1.19.1
+  device_apps_ng: ^3.0.2
+  url_launcher: ^6.3.3
+  shizuku_api: ^1.3.1
+  flutter_app_info: ^3.0.3
+  device_info_plus: ^11.5.0
+#  flutter_app_icon_changer: ^0.1.1
+#  restart_app: ^1.3.2
+  once: ^1.6.3
+  tutorial_coach_mark: ^1.3.3
+  share_plus: ^10.0.2
+
+  connectivity_plus: ^7.3.2
+  font_awesome_flutter: ^11.0.0
+  native_toast: ^0.0.2
+  expressive_loading_indicator: ^0.0.1
+  material_new_shapes: ^1.0.0
+  
+
+
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  auto_translator: ^2.3.2
   flutter_lints: ^5.0.0
+  build_runner: ^2.4.14
+  custom_lint: ^0.7.6
+  riverpod_lint: ^2.6.5
+  flutter_driver:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+# TEMPORARY: shizuku_api 1.2.4 (Android 7 permission-crash fix) is not on
+# pub.dev yet. Delete this block once `flutter pub publish` is done for 1.2.4.
+# dependency_overrides:
+#   shizuku_api:
+#     path: ../Shizuku-Plugin
+
 flutter:
+  generate: true #for translation
   uses-material-design: true
+  fonts:
+    - family: Exo2
+      fonts:
+        - asset: assets/fonts/Exo2-Regular.ttf
   assets:
     - assets/
-    - assets/logo.png
+    - assets/uad_lists.json
+    - assets/easter_egg/sasuke.png
+

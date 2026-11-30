@@ -1,0 +1,553 @@
+{
+  "@@locale": "en",
+  "appTitle": "Debloater",
+  "devName": "Santhosh Subramani",
+  "@_UNIVERSAL": {},
+  "ok": "Ok",
+  "cancel": "Cancel",
+  "processing": "Processing",
+  "delete": "Delete",
+  "run": "Run",
+  "continueAction": "Continue",
+  "restore": "Restore",
+  "disable": "Disable",
+  "keepDataUninstall": "Uninstall While keeping its data",
+  "uninstall": "Uninstall",
+  "monthly": "monthly",
+  "subscriptions": "Subscriptions",
+  "yearly": "yearly",
+  "year": "year",
+  "months": "months",
+  "month": "month",
+  "termsAndConditions": "Terms And Conditions",
+  "privacyPolicy": "Privacy Policy",
+  "@_ADBLOCK_DETECTED": {},
+  "adBlockTitle": "AdBlocker Detected",
+  "adBlockContentTitle": "Please turn off adBlocker",
+  "adBlockContentSubtitle": "Check if you have any adblock DNS in system settings-> Network & Internet -> Private Dns \n Remove if you find anything related to Ad Blocking",
+  "@_PAYWALL": {},
+  "premiumUserDialog": "You are already a premium user!",
+  "proTitle": "Pro",
+  "benefitOne": "No Ads in entire app",
+  "benefitTwo": "It supports the development very much",
+  "footerText": "A purchase will be applied to your account upon confirmation of the amount selected. Subscriptions will automatically renew unless cancelled within 24 hours of end of current period. You can cancel anytime using your account settings.",
+  "restorePurchases": "Restore Purchases",
+  "firstSubscriptionOne": "1",
+  "firstSubscriptionYear": "Year",
+  "secondSubscriptionOne": "6",
+  "secondSubscriptionYear": "months",
+  "thirdSubscriptionOne": "1",
+  "thirdSubscriptionYear": "month",
+  "@_PURCHASE_VERIFY_DIALOG": {},
+  "purchaseTitle": "Purchase Done ?",
+  "purchaseSubtitle": "If purchase is completed click OK to restart the app,\n CANCEL if didn't purchased",
+  "@_SPLASH_PAGE": {},
+  "shizukuNotRunningWarning": "Shizuku Not Running, Go start it with Wireless Debugging",
+  "shizukuPermissionNotGrantedWarning": " Shizuku Permission Not Granted",
+  "grantShizukuPermissionButton": "Grant Permission",
+  "@shizukuNotInstalledWarning": {
+    "description": "Text shown in center on Splash Screen if user did not installed shizuku app."
+  },
+  "shizukuNotInstalledGuide": "Step-By-Step Guide",
+  "@shizukuNotInstalledGuide": {
+    "description": "Guide Button shown in center on Splash Screen redirects to guide of shizuku if user did not installed shizuku app."
+  },
+  "openShizukuButton": "Open Shizuku",
+  "shizukuNotInstalledWarning": "You cannot manage bloatwares without this app",
+  "installShizukuLaterButton": "install later",
+  "shizukuRequiredSheetTitle": "Shizuku Needed",
+  "@shizukuRequiredSheetTitle": {
+    "description": "Title of the bottom sheet shown when an action needs Shizuku but it isn't ready."
+  },
+  "shizukuRequiredSheetSubtitle": "This action needs Shizuku to run. Set it up, then try again.",
+  "@shizukuRequiredSheetSubtitle": {
+    "description": "Subtitle of the bottom sheet shown when an action needs Shizuku but it isn't ready."
+  },
+  "installShizukuButton": "Install Shizuku",
+  "@installShizukuButton": {
+    "description": "Button in the Shizuku-required bottom sheet that opens the Play Store listing for Shizuku."
+  },
+  "@_ONBOARDING_PAGE": {},
+  "uninstallBloatwareMessage": "Uninstall Bloatware from Your device",
+  "removeBloatwaresTitle": "Remove Bloatwares",
+  "removeBloatwaresSubtitle": "Remove bloatware and unwanted apps with working Workaround.",
+  "noComputerNeededTitle": "No Computer Needed",
+  "noComputerNeededSubtitle": "All operations run directly on your phone If you are Android 11+",
+  "noRootRequiredTitle": "No Root Required",
+  "noRootRequiredSubtitle": "Safe and easy to use without rooting your device",
+  "trustedHelperAppTitle": "Trusted Helper App",
+  "trustedHelperAppSubtitle": "Uses Shizuku, a trusted helper app from Google Play",
+  "getStartedButton": "Get Started",
+  "@_ONBOARDING_PAGE_2": {},
+  "whyShizukuWorksTitle": "Why Shizuku Works",
+  "safeWorkaroundTitle": "Safe Workaround",
+  "safeWorkaroundSubtitle": "Shizuku lets us remove bloatware without risky root access.",
+  "fullControlTitle": "Full Control",
+  "fullControlSubtitle": "You’re in full control of permissions and can revoke anytime.",
+  "openSourceTitle": "Open Source",
+  "openSourceSubtitle": "Shizuku is open source and community trusted.",
+  "understoodLetsGoButton": "Understood lets go",
+  "@_INITIAL_WARNING_BOTTOM_SHEET": {},
+  "warningTitle": "Warning",
+  "warningSubtitle": "Essential tips before you begin managing system apps",
+  "warningFirstItemTitle": "Turn on connectivity before managing apps",
+  "warningFirstItemSubtitle": "Keep mobile data, Wi-Fi, Bluetooth, hotspot, and location on before modifying system apps so network and system services stay healthy.",
+  "warningSecondItemTitle": "Backup app data before uninstalling",
+  "warningSecondItemSubtitle": "Export important data, accounts, and chats before removing any packages to avoid irreversible data loss.",
+  "warningThirdItemTitle": "No need to disable all apps",
+  "warningThirdItemSubtitle": "Removing every system app will not necessarily result in a huge performance boost and may cause bugs. Stick to Recommended apps.",
+  "warningUadOverridesTitle": "Open-Source & Live Overrides",
+  "warningUadOverridesSubtitle": "We use the open-source Universal Android Debloater (UAD) list as our foundation, and continuously apply live safety overrides if users face any issues on specific ROMs.",
+  "warningFooterItemTitle": "You are in full control of your device",
+  "warningFooterItemSubtitle": "We provide verified presets and dynamic overrides, but modifying system software requires care. Don't be afraid, just be mindful!",
+  "warningGotItButton": "I Understand",
+  "warningBadgeMobileData": "Mobile Data",
+  "warningBadgeWifi": "Wi-Fi",
+  "warningBadgeBluetooth": "Bluetooth",
+  "warningBadgeHotspot": "Hotspot",
+  "warningBadgeLocation": "Location",
+  "warningBadgeChats": "Chats",
+  "warningBadgePhotos": "Media & Files",
+  "warningBadgeAccounts": "Accounts",
+  "warningBadgeOpenSource": "Open-Source UAD",
+  "warningBadgeLiveOverrides": "Live Overrides",
+  "warningBadgeRecommended": "Recommended First",
+  "warningScrollHint": "Scroll down for more tips",
+  "warningDontShowAgainTitle": "Don't show this warning on startup",
+  "warningDontShowAgainSubtitle": "You can always review these safety tips in Settings > Safety tips",
+  "nonRecommendedWarningTitle": "Caution: Non-Recommended Apps",
+  "nonRecommendedWarningMixedMessage": "You selected {count} app(s) outside the Recommended category alongside recommended apps.",
+  "@nonRecommendedWarningMixedMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nonRecommendedWarningOnlyMessage": "All {count} selected app(s) are outside the Recommended category.",
+  "@nonRecommendedWarningOnlyMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nonRecommendedWarningRiskBody": "Modifying or removing apps outside the Recommended list carries higher risk and may cause device bootloops or system malfunctions. Proceeding is entirely at your own care and responsibility.",
+  "nonRecommendedWarningCancel": "Cancel & Review",
+  "nonRecommendedWarningProceed": "I Understand the Risk, Proceed",
+  "nonRecommendedDontShowAgainTitle": "Don't warn me again for risky apps",
+  "nonRecommendedDontShowAgainSubtitle": "You can re-enable this protection anytime in Settings",
+  "warnOnNonRecommendedTitle": "Warn on non-recommended apps",
+  "warnOnNonRecommendedSubtitle": "Show 5-second countdown warning when selecting apps outside Recommended",
+  "resetWarningsTitle": "Reset safety warnings",
+  "resetWarningsDone": "Safety warnings have been re-enabled",
+  "@_HOME_PAGE": {},
+  "homeScreenTitle": "Apps",
+  "homeScreenAppsWithUninstalled": "{appsCount} + {uninstalledCount} uninstalled apps",
+  "@homeScreenAppsWithUninstalled": {
+    "placeholders": {
+      "appsCount": {
+        "type": "int"
+      },
+      "uninstalledCount": {
+        "type": "int"
+      }
+    }
+  },
+  "homeScreenRecommendedTitle": "Recommended",
+  "homeScreenAdvancedTitle": "Advanced",
+  "homeScreenExpertTitle": "Expert",
+  "homeScreenUnsafeTitle": "Unsafe",
+  "homeScreenWontUninstallTitle": "Wont Uninstall",
+  "homeScreenUnknownTitle": "Unknown",
+  "homeScreenSelected": "selected",
+  "homeScreenAnalyseAction": "Analyse & Remove",
+  "homeScreenRecommendedCount": "{count} safe to remove",
+  "@homeScreenRecommendedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@_ANALYSE_PAGE": {},
+  "analyseTitle": "Analyse",
+  "analyseStillInDeviceTitle": "Still In Device",
+  "analyseSelectPrefixHint": "Select Prefix",
+  "analyseUninstalledAppsTitle": "Restore Uninstalled Apps",
+  "analyseRestoreAllTitle": "Restore All",
+  "@SETTINGS_PAGE": {},
+  "settingsTitle": "Settings",
+  "noAdsBanner": "No Ads",
+  "noAdsTitle1": "1 Month",
+  "noAdsSubTitle1": "All Ads will be disabled for subscription period",
+  "noAdsTitle2": "1 Year",
+  "noAdsPurchaseButton": "Purchase",
+  "aboutSectionTitle": "About",
+  "aboutSectionHelpTitle": "Youtube Tutorial",
+  "aboutSectionHelpSiteTitle": "Faq site",
+  "aboutSectionSubmitFeedback": "Submit Feedback",
+  "aboutSectionGithubRepository": "Github Repository",
+  "aboutSectionDiscord": "Discord",
+  "aboutSectionNotice": "If any issues occur within app please report it via the Github repository / Discord support, when submitting an issue, be sure to give logs and optionally screenshots",
+  "generalSectionTitle": "General",
+  "generalSectionDisplay": "Display",
+  "generalSectionAppIcon": "App Icon",
+  "generalSectionLanguage": "Language",
+  "@_ABOUT_PAGE": {},
+  "aboutPageVersion": "version {version}",
+  "@aboutPageVersion": {
+    "description": "version of app without build number",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutPageDevelopersTitle": "Developers",
+  "aboutPageSponsorsTitle": "Sponsors",
+  "@_CHANGELOG_PAGE": {},
+  "changelogTitle": "Changelog",
+  "@_DISPLAY_PAGE": {},
+  "displayTitle": "Display",
+  "displayAppearance": "Appearance",
+  "displayPureDarkMode": "Pure Dark Mode",
+  "displaySystemMode": "System",
+  "displayLightMode": "Light",
+  "displayDarkMode": "Dark",
+  "donateSectionTitle": "Donations",
+  "donateSectionFirstItemTitle": "Show Your Support",
+  "donateSectionSecondItemTitle": "Name in Sponsors Panel",
+  "donateSectionFirstItemSubTitle": "Show your support by donating!, if you cant donate, share my app to your friends 😊",
+  "donateSectionSecondItemSubTitle": "Your name will be displayed in about page as sponsor",
+  "donateButton": "Donate",
+  "logSectionTitle": "Logs: {count}",
+  "@logSectionTitle": {
+    "description": "log count of app",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewLogsTitle": "View Logs",
+  "@_LANGUAGE_PAGE": {},
+  "languageTitle": "Languages",
+  "@_APP_ICON_PAGE": {},
+  "appIconTitle": "Change App Icon",
+  "appIconNotSupported": "Changing the icon is not supported on this device",
+  "@_HISTORY_PAGE": {},
+  "historyTitle": "History",
+  "@historyTitle": {
+    "description": "history page title"
+  },
+  "noHistoryAvailable": "No history available",
+  "clearAllHistoryTitle": "Delete All History",
+  "clearAllHistoryContent": "Are you sure you want to delete all history?",
+  "historyReadyToRemove": "Ready to remove",
+  "historyDeprecationNoticeTitle": "Notice",
+  "@historyDeprecationNoticeTitle": {
+    "description": "Title for notice about future removal of history/uninstalled section"
+  },
+  "historyDeprecationNoticeMessage": "This section might be removed soon as you can now view and restore uninstalled apps directly using the \"Uninstalled\" filter on the Home screen.",
+  "@historyDeprecationNoticeMessage": {
+    "description": "Message explaining that the history/uninstalled section may be removed because of the home screen uninstalled filter"
+  },
+  "historyDeprecationNoticeAction": "Try Home Filter",
+  "@historyDeprecationNoticeAction": {
+    "description": "Action button to navigate to home screen and try the uninstalled filter"
+  },
+  "@_UTILS": {},
+  "shizukuNotInstalledSnackBar": "Shizuku is not installed",
+  "shizukuNotRunningToast": "Shizuku not running, opening Shizuku",
+  "shizukuPermissionNotGrantedToast": "Shizuku permission not granted, opening Shizuku",
+  "finish": "Finish",
+  "next": "Next",
+  "tutorialText1": "- Long Press to select apps\n- You can click Delete (bin icon) to uninstall them",
+  "tutorialText2": "- Click on right arrow ( → ) to Uninstall that particular app\n- Click Run to Uninstall all Apps you Selected",
+  "tutorialText3": "- You have 3 Options:\n1. Uninstall:  uninstalls the app\n2. Uninstall while keeping its data: this option deletes the app while keeping the data of app\n3. Disable : some apps wont uninstall, use this to disable it",
+  "tutorialText4": "- Restore Uninstalled Apps:\n- click on Restore All to restore all uninstalled apps\n- click restore in individual app item to restore that particular app",
+  "tutorialStep1": "- Tap apps to select them\n- Then tap Review & Remove",
+  "tutorialStep2": "- The colored tag shows how safe each app is to remove: Recommended is safe, Expert and Unsafe need care\n- Pick how to remove them, then tap Remove",
+  "tutorialStep3": "- You have 3 options:\n1. Uninstall: removes the app\n2. Uninstall while keeping its data: removes the app but keeps its data\n3. Disable: hides and stops the app, the gentlest option",
+  "tutorialStep4": "- Changed your mind? Tap Undo right after removing\n- Any removed app can be restored from the Removed tab or from History",
+  "home": "Home",
+  "all": "All",
+  "searchApps": "Search apps",
+  "error": "Error",
+  "unknownError": "Unknown error",
+  "restoringApp": "Restoring {appName}...",
+  "@restoringApp": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "successfullyRestored": "Successfully restored {appName}",
+  "@successfullyRestored": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToRestore": "Failed to restore {appName}",
+  "@failedToRestore": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "noUninstalledAppsToRestore": "No uninstalled apps to restore",
+  "restoringAppsCount": "Restoring {count} app(s)...",
+  "@restoringAppsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreComplete": "Restore complete - Success: {success}, Failed: {fail}",
+  "@restoreComplete": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "fail": {
+        "type": "int"
+      }
+    }
+  },
+  "noUninstalledAppsAvailable": "No uninstalled apps available",
+  "restoreSelected": "Restore Selected",
+  "noAppsFoundToUninstall": "No apps found to uninstall",
+  "safelyRestoreDeletedItems": "Safely restore deleted items",
+  "noUninstalledAppsFound": "No uninstalled apps found",
+  "aboutAndSupport": "About & Support",
+  "rateAndReview": "Rate & Review",
+  "developer": "Developer",
+  "removeAdsSub": "Remove ads & support development",
+  "debugConfig": "DEBUG CONFIG",
+  "status": "Status",
+  "statusFree": "Free",
+  "statusPremium": "Premium",
+  "enterDebugUserId": "Enter Debug User ID",
+  "logout": "Logout",
+  "userId": "User ID: {id}",
+  "@userId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "@_REVIEW_AND_REMOVE": {},
+  "homeScreenReviewAction": "Review & Remove",
+  "reviewTitle": "Review & Remove",
+  "reviewRemovedTab": "Removed",
+  "reviewMethodTitle": "How should they be removed?",
+  "methodUninstallDesc": "Removes the app for your user. You can restore it any time.",
+  "methodKeepDataDesc": "Same as Uninstall, but keeps the app's data so a restore brings its settings back.",
+  "methodDisableDesc": "Keeps the app installed but hidden and stopped. The gentlest option, great for trying a removal out.",
+  "reviewRiskHint": "Some of these apps are risky to remove. Consider Disable first, it's easy to undo.",
+  "removeAppsButton": "{count, plural, =1{Remove 1 app} other{Remove {count} apps}}",
+  "@removeAppsButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "disableAppsButton": "{count, plural, =1{Disable 1 app} other{Disable {count} apps}}",
+  "@disableAppsButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "removingApp": "Removing {appName}...",
+  "@removingApp": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "removeResultSuccess": "{count, plural, =1{1 app removed} other{{count} apps removed}}",
+  "@removeResultSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "removeResultFailed": "{count} failed",
+  "@removeResultFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "removeResultShizukuNotReady": "Shizuku wasn't ready, so nothing was changed.",
+  "undoButton": "Undo",
+  "unsafeConfirmTitle": "Remove risky apps?",
+  "unsafeConfirmBody": "These apps are marked Unsafe. Removing them can break your phone and may need a factory reset to fix.",
+  "unsafeConfirmCheckbox": "I understand the risk",
+  "removedDisabledLabel": "Disabled",
+  "uninstalledLabel": "Uninstalled",
+  "cantRemoveApp": "{appName} can't be removed",
+  "@cantRemoveApp": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "shizukuBannerAction": "Set up",
+  "howItWorksTitle": "How it works",
+  "safetyTipsTitle": "Safety tips",
+  "copyDiagnosticsTitle": "Copy diagnostic info",
+  "copyDiagnosticsDone": "Copied. Paste it into your bug report.",
+  "filterSheetTitle": "Filter & sort",
+  "filterReset": "Reset",
+  "filterSourceTitle": "Source",
+  "filterSortTitle": "Sort by",
+  "sortByName": "Name",
+  "sortByRisk": "Safest first",
+  "sourceOem": "Manufacturer",
+  "sourceGoogle": "Google",
+  "sourceAosp": "Android (AOSP)",
+  "sourceCarrier": "Carrier",
+  "sourceMisc": "Other",
+  "sourcePending": "Unreviewed",
+  "selectAllShown": "Select all shown",
+  "noAppsMatch": "No apps match your filters",
+  "scrollToTop": "Back to top",
+  "updateAvailableContent": "Would you like to update the app?\n{current} -> {latest}",
+  "@updateAvailableContent": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "toolsUsed": "Tools Used",
+  "noActivePurchaseFound": "No active purchase found",
+  "ignoredString": "Ignore this string!",
+  "@ignoredString": {
+    "translator": {
+      "ignore": true
+    }
+  },
+  "clearData": "Clear Data",
+  "closeBtn": "Close",
+  "skipBtn": "Skip",
+  "interactiveTutorial": "Interactive Tutorial",
+  "coachSearchAppsTitle": "Search Apps",
+  "coachSearchAppsBody": "Quickly find apps by name or package.",
+  "coachRestoreTitle": "Restore",
+  "coachRestoreBody": "View and restore your uninstalled apps here.",
+  "coachPreviousBtn": "Previous",
+  "coachNextBtn": "Next",
+  "coachFinishBtn": "Finish",
+  "coachGotItBtn": "Got it!",
+  "paywallLifetimeTitle": "Lifetime Pro",
+  "paywallLifetimeSubtitle": "One-time payment. Full access forever.",
+  "paywallForeverBadge": "FOREVER",
+  "paywallUnlockLifetime": "Unlock Lifetime Access",
+  "paywallSupportTitle": "Support the Developer",
+  "paywallSupportBody": "If you love using Debloater, consider supporting future development with a friendly support tip!",
+  "paywallMonthlyTip": "Monthly Tip",
+  "paywallSixMonthTip": "6-Month Tip",
+  "paywallAnnualTip": "Annual Tip",
+  "paywallThanksTitle": "Thank You!",
+  "paywallThanksBody": "Your generous support helps sustain ongoing development and future updates of Debloater! We truly appreciate you!",
+  "paywallYoureWelcome": "You're welcome!",
+  "manageSubscriptions": "Manage Subscriptions",
+  "notificationsTitle": "Notifications",
+  "notificationUntil": "Until {date}",
+  "@notificationUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationCopied": "Notification copied to clipboard",
+  "notificationCopy": "Copy",
+  "notificationsEmptyTitle": "All caught up!",
+  "notificationsEmptyBody": "You don't have any notifications right now.",
+  "logsAutoscrollOn": "Autoscroll on",
+  "logsAutoscrollOff": "Autoscroll paused",
+  "logsCopyTooltip": "Copy diagnostic report",
+  "logsShareTooltip": "Share diagnostic report",
+  "logsClearTooltip": "Clear logs",
+  "logsCopied": "Diagnostic report copied to clipboard",
+  "logsClearTitle": "Clear logs?",
+  "logsClearBody": "This removes all in-memory logs. It can't be undone.",
+  "logsClearConfirm": "Clear all",
+  "logsSearchHint": "Search logs, tags, errors...",
+  "logsEmptyTitle": "No logs found",
+  "logsEmptyFiltered": "Try adjusting your search or level filter",
+  "logsEmptyIdle": "Logs appear here as the app does things",
+  "appDetailsTitle": "App information",
+  "appDetailsVersion": "Version",
+  "appDetailsStatus": "Status",
+  "appDetailsEnabled": "Enabled",
+  "appDetailsDisabled": "Disabled",
+  "appDetailsRisk": "UAD category",
+  "appDetailsInstalled": "Installed",
+  "appDetailsUpdated": "Updated",
+  "appDetailsApkPath": "APK path",
+  "appDetailsDataDir": "Data directory",
+  "appDetailsNotAvailable": "Not available",
+  "appDetailsOpenSettings": "App info",
+  "appDetailsLaunch": "Launch app",
+  "appDetailsCantLaunch": "This app can't be launched",
+  "appDetailsTooltip": "App details",
+  "appDetailsRemove": "Remove…",
+  "appDetailsEnable": "Enable",
+  "appDetailsClearData": "Clear data",
+  "appDetailsClearConfirmTitle": "Clear app data?",
+  "appDetailsClearConfirmBody": "This erases the settings and stored data of {app}. The app itself stays installed.",
+  "@appDetailsClearConfirmBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "appDetailsClearDone": "Data cleared for {app}",
+  "@appDetailsClearDone": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "appDetailsClearFailed": "Couldn't clear data for {app}",
+  "@appDetailsClearFailed": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "tutorialStepTitle1": "Select apps",
+  "tutorialStepTitle2": "Check the risk",
+  "tutorialStepTitle3": "Choose how to remove",
+  "tutorialStepTitle4": "Undo & restore",
+  "tourSelectBody": "Tap an app to select it (long-press works too). Tap the ⓘ icon on a row for its details.",
+  "tourReviewBody": "Nothing is removed yet. Review your selection here, pick how to remove the apps, and undo if you change your mind.",
+  "cantUninstallBannerTitle": "Manufacturer-Protected Apps",
+  "cantUninstallBannerMessage": "Your device manufacturer (e.g. Vivo, iQOO, Samsung, OPPO) strictly locks these packages in the system firmware. Android denies uninstallation with user-restriction errors (DELETE_FAILED_USER_RESTRICTED). They cannot be deleted or disabled via Shizuku or ADB without root access.",
+  "cantUninstallDetailWarning": "Protected by device manufacturer. Cannot be uninstalled without root access.",
+  "noCantUninstallAppsFound": "No manufacturer-restricted apps detected on this device."
+}

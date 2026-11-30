@@ -17,34 +17,15 @@ We respect your privacy. **We do not collect any Personally Identifiable Informa
 
 ## 2. Information We Collect and Why
 
-To ensure the app operates reliably, diagnose silent failures, and improve user experience, we collect limited, non-personal diagnostic and usage information through standard industry services.
+To ensure the app operates reliably and diagnose silent failures, we collect limited, non-personal diagnostic information.
 
-### A. Usage Telemetry & Operational Analytics (Firebase Analytics)
-We use **Google Analytics for Firebase** to understand how the app performs and where users encounter blockers. The data collected is anonymous, aggregated, and includes:
-* **Feature interactions:** Taps on actions (e.g., uninstall, keep data, disable, restore, clear data).
-* **Operation outcomes:** Whether an app removal or restore succeeded or failed, and the execution duration (in milliseconds).
-* **Shizuku readiness:** Anonymized status indicators (e.g., whether Shizuku is ready, not installed, not running, or permission denied) to identify onboarding friction.
-* **App performance metrics:** Time taken to query installed system packages and whether a query timed out.
-* **Basic device attributes:** Device model, brand, manufacturer, and Android OS version.
-
-### B. Diagnostic & Crash Reporting (Firebase Crashlytics)
+### Diagnostic & Crash Reporting (Firebase Crashlytics)
 To fix bugs and eliminate silent failures that degrade app performance, we use **Firebase Crashlytics**. When an operation fails or the app encounters an issue, Crashlytics records:
 * **Shell failure reasons:** Specific Android Package Manager failure codes (such as `DELETE_FAILED_INTERNAL_ERROR`, `DELETE_FAILED_DEVICE_POLICY_MANAGER`, or `DELETE_FAILED_USER_RESTRICTED`) along with the target package name.
 * **Device state at failure:** Android SDK level, device manufacturer, model, and network connectivity state (online/offline).
 * **Stack traces:** Technical error logs indicating where in the code an error occurred.
 
 All sensitive text is automatically redacted before transmission to prevent incidental collection of private information.
-
-### C. In-App Purchases & Subscriptions (RevenueCat & Google Play Billing)
-If you purchase an optional subscription or in-app upgrade:
-* Financial and payment data (credit card numbers, billing addresses) is handled entirely by **Google Play Billing**. We never receive, process, or store your payment details.
-* We use **RevenueCat** to verify purchase receipts and activate entitlements across sessions. RevenueCat receives an anonymous app user identifier and receipt tokens.
-
-### D. Advertising (Google AdMob)
-For users using the free version of the app:
-* We display advertisements provided by **Google Mobile Ads (AdMob)**.
-* AdMob may use device advertising identifiers (such as the Google Advertising ID / GAID) and coarse location data to serve relevant ads in accordance with Google's advertising policies.
-* Premium subscribers have all advertisements disabled.
 
 ---
 
@@ -61,10 +42,7 @@ All privileged operations (such as `pm uninstall`, `pm disable-user`, and `cmd p
 Our application integrates with trusted third-party services that process data in accordance with their respective privacy policies:
 
 * **Google Play Services:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
-* **Google Analytics for Firebase:** [https://firebase.google.com/policies/analytics](https://firebase.google.com/policies/analytics)
 * **Firebase Crashlytics:** [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
-* **Google AdMob:** [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
-* **RevenueCat:** [https://www.revenuecat.com/privacy](https://www.revenuecat.com/privacy)
 
 ---
 
@@ -91,5 +69,5 @@ We may update our Privacy Policy periodically to reflect app updates, new featur
 
 If you have any questions, concerns, or feedback regarding this Privacy Policy or your data, you can open an issue on our GitHub repository or contact us:
 
-* **GitHub Issues:** [https://github.com/santhosh-D-subramani/Debloater/issues](https://github.com/santhosh-D-subramani/Debloater/issues)
+* **GitHub Issues:** [https://github.com/santhosh-D-subramani/system-app-remover-/issues](https://github.com/santhosh-D-subramani/system-app-remover-/issues)
 * **Developer Website:** [https://santhoshdsubramani.in](https://santhoshdsubramani.in)

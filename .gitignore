@@ -1,3 +1,8 @@
+# AI & Agent artifacts
+.agent/
+.agents/
+.claude/
+
 # Miscellaneous
 *.class
 *.log
@@ -5,9 +10,11 @@
 *.swp
 .DS_Store
 .atom/
+.build/
 .buildlog/
 .history
 .svn/
+.swiftpm/
 migrate_working_dir/
 
 # IntelliJ related
@@ -41,4 +48,20 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/build/
+.gradle/
+*.apk
 
+# Signing, keys, and environment secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+android/key.properties
+key.properties
+translator_key
+
+# Tests
+test/
