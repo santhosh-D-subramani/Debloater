@@ -9,7 +9,7 @@
 
 ## 2026-11-30: Upgrade Gradle Wrapper to 9.3.1 for Flutter CI
 
-- **Decision**: Upgraded `distributionUrl` in `android/gradle/wrapper/gradle-wrapper.properties` to `gradle-9.3.1-all.zip` and appended `--android-skip-build-dependency-validation` to `flutter build apk` in CI.
-- **Rejected alternatives**: Upgrading Gradle via Android Studio GUI; relying on local IDE prompts.
-- **Reason for rejection**: Modifying `gradle-wrapper.properties` directly in terminal is deterministic and atomic, eliminating unnecessary IDE overhead and sync churn.
+- **Decision**: Upgraded `distributionUrl` in `android/gradle/wrapper/gradle-wrapper.properties` to `gradle-9.3.1-all.zip`, set CI JDK to Temurin 21, removed conflicting `ndk.abiFilters` from `android/app/build.gradle.kts`, and appended `--android-skip-build-dependency-validation` to `flutter build apk` in CI.
+- **Rejected alternatives**: Upgrading Gradle via Android Studio GUI; keeping `ndk.abiFilters` in `defaultConfig`; staying on JDK 17.
+- **Reason for rejection**: Hardcoded `ndk.abiFilters` causes direct `EvalIssueException: Conflicting configuration` when `--split-per-abi` is enabled and triggered `NoSuchMethodError` on `ApplicationExtension.getDefaultConfig()` in Gradle 9. JDK 21 is required for Gradle 9 and Kotlin 2.2+. Direct wrapper and config fixes are deterministic.
 - **Reversal trigger**: Upstream Flutter changes its minimum Gradle baseline or AGP version compatibility.
