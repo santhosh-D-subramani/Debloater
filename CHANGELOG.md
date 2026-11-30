@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),  
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.17.36] - 2026-11-30
+### Chore & Build
+- **Upgrade Android Build Stack to AGP 9.1.0 and Gradle 9.3.1:**
+  - Upgraded Android Gradle Plugin to `9.1.0` and Kotlin plugin to `2.3.20` in `android/settings.gradle.kts`.
+  - Upgraded Gradle distribution wrapper to `9.3.1-all` in `android/gradle/wrapper/gradle-wrapper.properties`.
+  - Added Foojay toolchain resolver plugin and configured Gradle daemon JVM to JDK 21 in `android/gradle/gradle-daemon-jvm.properties`.
+  - Migrated deprecated `kotlinOptions` to modern `kotlin { compilerOptions { jvmTarget = JVM_17 } }` in `android/app/build.gradle.kts`.
+
 ## [8.17.35] - 2026-11-30
 ### Chore & CI
 - **Automated Split APK Release Workflow:**
