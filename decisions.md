@@ -7,9 +7,9 @@
 - **Reason for rejection**: Universal APKs are significantly larger (~3x file size) containing unneeded native libraries for end users. Committing keystores to git is an intolerable security hazard. Hardcoding release signing without fallback breaks local builds when developers don't have the production release key.
 - **Reversal trigger**: If Google Play AAB bundle distribution is reintroduced as the sole distribution channel.
 
-## 2026-11-30: Upgrade Gradle Wrapper to 9.3.1 for Flutter CI
+## 2026-11-30: Align Gradle 8.14 with AGP 8.13.1 and Fix Self-Evaluation
 
-- **Decision**: Upgraded `distributionUrl` in `android/gradle/wrapper/gradle-wrapper.properties` to `gradle-9.3.1-all.zip`, set CI JDK to Temurin 21, removed conflicting `ndk.abiFilters` from `android/app/build.gradle.kts`, and appended `--android-skip-build-dependency-validation` to `flutter build apk` in CI.
-- **Rejected alternatives**: Upgrading Gradle via Android Studio GUI; keeping `ndk.abiFilters` in `defaultConfig`; staying on JDK 17.
-- **Reason for rejection**: Hardcoded `ndk.abiFilters` causes direct `EvalIssueException: Conflicting configuration` when `--split-per-abi` is enabled and triggered `NoSuchMethodError` on `ApplicationExtension.getDefaultConfig()` in Gradle 9. JDK 21 is required for Gradle 9 and Kotlin 2.2+. Direct wrapper and config fixes are deterministic.
-- **Reversal trigger**: Upstream Flutter changes its minimum Gradle baseline or AGP version compatibility.
+- **Decision**: Pinned Gradle wrapper to `8.14` in `android/gradle/wrapper/gradle-wrapper.properties` to maintain binary compatibility with AGP `8.13.1`, guarded `evaluationDependsOn(":app")` in `android/build.gradle.kts` (`if (project.path != ":app")`), removed conflicting `ndk.abiFilters`, and used `--android-skip-build-dependency-validation` in CI.
+- **Rejected alternatives**: Upgrading Gradle to 9.3.1 with AGP 8.13.1; removing evaluationDependsOn entirely without testing plugins.
+- **Reason for rejection**: AGP 8.13.1 is strictly built for Gradle 8.14. Gradle 9 breaks binary compatibility with AGP 8.x (`ApplicationExtension.getDefaultConfig()` bytecode mismatch). Unguarded `subprojects { project.evaluationDependsOn(":app") }` caused `:app` to evaluate on itself at line 55.
+- **Reversal trigger**: When upgrading AGP to 9.x once Flutter and all plugin ecosystems officially transition.
